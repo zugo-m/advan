@@ -67,7 +67,6 @@ const resources = {
       "profile.applications": "Applications",
       "profile.saved": "Saved Opportunities",
       "profile.journey": "Your Journey",
-      "profile.goalAchieved": "Goal Achieved",
       "profile.interviews": "Interviews",
       
       // Chatbot
@@ -156,7 +155,6 @@ const resources = {
       "profile.applications": "Candidatures",
       "profile.saved": "Opportunités sauvegardées",
       "profile.journey": "Votre parcours",
-      "profile.goalAchieved": "Objectif atteint",
       "profile.interviews": "Entretiens",
       
       // Chatbot
@@ -245,7 +243,6 @@ const resources = {
       "profile.applications": "Aplicaciones",
       "profile.saved": "Oportunidades guardadas",
       "profile.journey": "Tu viaje",
-      "profile.goalAchieved": "Objetivo logrado",
       "profile.interviews": "Entrevistas",
       
       // Chatbot
@@ -334,7 +331,6 @@ const resources = {
       "profile.applications": "Bewerbungen",
       "profile.saved": "Gespeicherte Möglichkeiten",
       "profile.journey": "Ihre Reise",
-      "profile.goalAchieved": "Ziel erreicht",
       "profile.interviews": "Interviews",
       
       // Chatbot
@@ -423,7 +419,6 @@ const resources = {
       "profile.applications": "आवेदन",
       "profile.saved": "सेव किए गए अवसर",
       "profile.journey": "आपकी यात्रा",
-      "profile.goalAchieved": "लक्ष्य हासिल",
       "profile.interviews": "इंटरव्यू",
       
       // Chatbot
@@ -512,7 +507,6 @@ const resources = {
       "profile.applications": "ଆବେଦନ",
       "profile.saved": "ସେଭ୍ କରାଯାଇଥିବା ସୁଯୋଗ",
       "profile.journey": "ଆପଣଙ୍କ ଯାତ୍ରା",
-      "profile.goalAchieved": "ଲକ୍ଷ୍ୟ ହାସଲ",
       "profile.interviews": "ସାକ୍ଷାତକାର",
       
       // Chatbot
