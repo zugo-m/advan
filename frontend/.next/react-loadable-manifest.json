@@ -1,0 +1,26 @@
+{
+  "components\\layout\\Layout.tsx -> ./Navbar": {
+    "id": "components\\layout\\Layout.tsx -> ./Navbar",
+    "files": [
+      "static/chunks/src_components_layout_Navbar_tsx.js"
+    ]
+  },
+  "pages\\dashboard.tsx -> @/components/dashboard/InsightsCard": {
+    "id": "pages\\dashboard.tsx -> @/components/dashboard/InsightsCard",
+    "files": [
+      "static/chunks/src_components_dashboard_InsightsCard_tsx.js"
+    ]
+  },
+  "pages\\dashboard.tsx -> @/components/dashboard/ProgressSummary": {
+    "id": "pages\\dashboard.tsx -> @/components/dashboard/ProgressSummary",
+    "files": [
+      "static/chunks/src_components_dashboard_ProgressSummary_tsx.js"
+    ]
+  },
+  "pages\\dashboard.tsx -> @/components/dashboard/TodayPanel": {
+    "id": "pages\\dashboard.tsx -> @/components/dashboard/TodayPanel",
+    "files": [
+      "static/chunks/src_components_dashboard_TodayPanel_tsx.js"
+    ]
+  }
+}

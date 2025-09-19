@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --bg: #0b1020;
+}
+
+body { @apply bg-slate-50 text-slate-900; }
+
+.container { @apply mx-auto px-4; }
+
+/* Theme tokens and helpers */
+.bg-primary { @apply bg-indigo-600; }
+.text-primary { @apply text-indigo-600; }
+.border-primary { @apply border-indigo-600; }
+.hover\:bg-primary-dark:hover { @apply bg-indigo-700; }
+.focus-ring { @apply focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-indigo-600; }
+
+/* Subtle card hover */
+.card { @apply bg-white rounded-lg shadow-sm border border-slate-200; }
+.card-hover:hover { @apply shadow-md; }
+
+/* Headings rhythm */
+h1 { @apply tracking-tight; }
+h2, h3 { @apply tracking-tight; }
+
+/* Fallback spinner animation (if animate-spin is unavailable) */
+@keyframes ska-spin {
+  to { transform: rotate(360deg); }
+}
+.ska-spin { animation: ska-spin 1s linear infinite; }

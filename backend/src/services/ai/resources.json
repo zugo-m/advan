@@ -1,0 +1,154 @@
+{
+  "JavaScript": [
+    "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide",
+    "https://roadmap.sh/javascript"
+  ],
+  "Python": [
+    "https://docs.python.org/3/tutorial/",
+    "https://roadmap.sh/python"
+  ],
+  "Data Structures": [
+    "https://cp-algorithms.com/",
+    "https://www.geeksforgeeks.org/data-structures/"
+  ],
+  "Algorithms": [
+    "https://cp-algorithms.com/",
+    "https://www.khanacademy.org/computing/computer-science/algorithms"
+  ],
+  "Git": [
+    "https://www.atlassian.com/git/tutorials",
+    "https://git-scm.com/docs/gittutorial"
+  ],
+  "Linux Basics": [
+    "https://ubuntu.com/tutorials/command-line-for-beginners",
+    "https://tldr.sh/"
+  ],
+  "React": [
+    "https://react.dev/learn",
+    "https://beta.reactjs.org/learn"
+  ],
+  "Node.js": [
+    "https://nodejs.org/en/learn",
+    "https://roadmap.sh/nodejs"
+  ],
+  "SQL": [
+    "https://www.sqltutorial.org/",
+    "https://mode.com/sql-tutorial/"
+  ],
+  "Data Visualization": [
+    "https://www.tableau.com/learn/articles/data-visualization",
+    "https://observablehq.com/@observablehq/visualization"
+  ],
+  "Machine Learning": [
+    "https://scikit-learn.org/stable/user_guide.html",
+    "https://developers.google.com/machine-learning/crash-course"
+  ],
+  "HTML": [
+    "https://developer.mozilla.org/en-US/docs/Learn/HTML",
+    "https://www.w3schools.com/html/"
+  ],
+  "CSS": [
+    "https://developer.mozilla.org/en-US/docs/Learn/CSS",
+    "https://www.w3schools.com/css/"
+  ],
+  "DOM": [
+    "https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction",
+    "https://www.freecodecamp.org/news/dom-explained/"
+  ],
+  "Accessibility": [
+    "https://developer.mozilla.org/en-US/docs/Learn/Accessibility",
+    "https://www.freecodecamp.org/news/web-accessibility-checklist/"
+  ],
+  "Responsive Design": [
+    "https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design",
+    "https://www.freecodecamp.org/news/css-media-queries-what-they-are-and-how-to-use-them/"
+  ],
+  "HTTP Basics": [
+    "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview",
+    "https://www.khanacademy.org/computing/ap-computer-science-principles/the-internet/x2d2f703b37b450c5:the-internet/a/intro-to-http"
+  ],
+  "Fetch API": [
+    "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch",
+    "https://www.freecodecamp.org/news/javascript-fetch-api-tutorial-with-js-fetch-post-and-header-examples/"
+  ],
+  "REST Basics": [
+    "https://developer.mozilla.org/en-US/docs/Glossary/REST",
+    "https://www.freecodecamp.org/news/rest-api-tutorial-rest-client-rest-service-and-api-calls-explained-with-code-examples/"
+  ],
+  "HTTP Methods": [
+    "https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods",
+    "https://www.freecodecamp.org/news/http-request-methods-explained/"
+  ],
+  "JSON Schemas": [
+    "https://www.freecodecamp.org/news/json-schema-examples/",
+    "https://www.freecodecamp.org/news/how-to-validate-json-in-node-js-using-json-schema/"
+  ],
+  "Auth & Error Handling": [
+    "https://www.freecodecamp.org/news/how-to-secure-rest-api/",
+    "https://www.freecodecamp.org/news/how-to-handle-errors-in-nodejs/"
+  ],
+  "Wireframing": [
+    "https://www.freecodecamp.org/news/wireframing-guide/",
+    "https://www.coursera.org/lecture/ux-design/wireframes-mockups-and-prototypes-2mFpO"
+  ],
+  "Prototyping": [
+    "https://www.freecodecamp.org/news/prototyping-guide/",
+    "https://www.coursera.org/lecture/ux-design/prototyping-basics-1mO7F"
+  ],
+  "Visual Hierarchy": [
+    "https://www.freecodecamp.org/news/visual-hierarchy-principles/",
+    "https://www.freecodecamp.org/news/typography-principles/"
+  ],
+  "Usability Heuristics": [
+    "https://www.freecodecamp.org/news/usability-heuristics-examples/",
+    "https://www.freecodecamp.org/news/how-to-conduct-usability-testing/"
+  ],
+  "Scrum Basics": [
+    "https://www.freecodecamp.org/news/scrum-guide/",
+    "https://www.coursera.org/learn/scrum-advanced"
+  ],
+  "Kanban": [
+    "https://www.freecodecamp.org/news/kanban-explained/",
+    "https://www.coursera.org/learn/kanban"
+  ],
+  "User Stories": [
+    "https://www.freecodecamp.org/news/what-are-user-stories-with-examples/",
+    "https://www.coursera.org/lecture/product-management/user-stories-bP6TL"
+  ],
+  "Estimation": [
+    "https://www.freecodecamp.org/news/agile-estimation-techniques/",
+    "https://www.coursera.org/learn/agile-project-management"
+  ],
+  "Requirements": [
+    "https://www.freecodecamp.org/news/requirements-engineering-overview/",
+    "https://www.coursera.org/learn/software-processes-and-agile-practices"
+  ],
+  "Design": [
+    "https://www.freecodecamp.org/news/design-basics/",
+    "https://www.coursera.org/specializations/graphic-design"
+  ],
+  "Implementation": [
+    "https://www.freecodecamp.org/news/software-development-life-cycle-explained/",
+    "https://www.codecademy.com/"
+  ],
+  "Testing": [
+    "https://www.freecodecamp.org/news/software-testing-beginners-guide/",
+    "https://www.coursera.org/learn/software-testing" 
+  ],
+  "Deployment": [
+    "https://www.freecodecamp.org/news/how-to-deploy-an-application/",
+    "https://www.coursera.org/lecture/devops/continuous-deployment-4yQ1C"
+  ],
+  "Unit Testing": [
+    "https://www.freecodecamp.org/news/unit-testing-best-practices/",
+    "https://www.coursera.org/learn/software-testing"
+  ],
+  "Integration Testing": [
+    "https://www.freecodecamp.org/news/integration-testing/",
+    "https://www.coursera.org/learn/software-testing"
+  ],
+  "Jest Basics": [
+    "https://www.freecodecamp.org/news/jest-unit-testing-tutorial/",
+    "https://www.youtube.com/watch?v=ajiAl5UNzBU"
+  ]
+}
